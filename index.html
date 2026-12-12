@@ -50,23 +50,38 @@
             <p>Amplía tus conocimientos en el <a href="https://es.wikipedia.org/wiki/Hardware">artículo sobre hardware de Wikipedia</a>.</p>
         </section>
 
-        <section class="perfiles">
-            <h2>Un ordenador para cada necesidad</h2>
-            <p>No todos los ordenadores están preparados para realizar las mismas tareas. Conocer sus componentes nos ayuda a elegir el equipo más adecuado para cada situación.</p>
+        <section class="perfiles bloque" aria-labelledby="titulo-perfiles">
+            <p class="etiqueta">Encuentra tu perfil</p>
+            <h2 id="titulo-perfiles">Un ordenador para cada necesidad</h2>
+            <p>No todos los equipos están preparados para las mismas tareas. Conocer sus componentes nos ayuda a elegir el ordenador adecuado.</p>
             <div class="tarjetas">
-                <article>
+                <article class="tarjeta-perfil">
+                    <span class="numero-perfil" aria-hidden="true">01</span>
                     <h3>Estudiar y trabajar</h3>
                     <p>Para navegar, utilizar programas de oficina o asistir a clases online, conviene contar con un SSD y suficiente memoria RAM.</p>
+                    <p class="prioridad">Prioridad: SSD y RAM</p>
                 </article>
-                <article>
+                <article class="tarjeta-perfil">
+                    <span class="numero-perfil" aria-hidden="true">02</span>
                     <h3>Videojuegos</h3>
                     <p>Los videojuegos exigentes necesitan un buen equilibrio entre procesador, tarjeta gráfica y memoria RAM.</p>
+                    <p class="prioridad">Prioridad: GPU y CPU</p>
                 </article>
-                <article>
+                <article class="tarjeta-perfil">
+                    <span class="numero-perfil" aria-hidden="true">03</span>
                     <h3>Programación y virtualización</h3>
                     <p>Al trabajar con varias máquinas virtuales, es importante disponer de suficiente RAM, un procesador adecuado y almacenamiento rápido.</p>
+                    <p class="prioridad">Prioridad: RAM y CPU</p>
                 </article>
             </div>
+        </section>
+
+        <section class="llamada" aria-labelledby="titulo-llamada">
+            <div>
+                <h2 id="titulo-llamada">Cada pieza tiene su función.</h2>
+                <p>Conoce los componentes, compara sus características y descubre cómo trabajan juntos.</p>
+            </div>
+            <a class="boton" href="componentes.html">Ver la guía de hardware →</a>
         </section>
     </main>
 
