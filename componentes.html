@@ -29,49 +29,67 @@
             <p>Conoce las piezas que forman un PC, sus funciones y cómo trabajan juntas.</p>
         </div>
 
-        <section>
+        <nav class="indice" aria-label="Índice de la guía">
+            <p class="etiqueta">En esta página</p>
+            <ul>
+                <li><a href="#hardware">Conceptos básicos</a></li>
+                <li><a href="#guia-hardware">Guía de componentes</a></li>
+                <li><a href="#comparativa-almacenamiento">HDD vs. SSD</a></li>
+                <li><a href="#cpu-vs-gpu">CPU vs. GPU</a></li>
+                <li><a href="#funcionamiento">Funcionamiento y audio</a></li>
+            </ul>
+        </nav>
+
+        <section id="hardware" class="bloque">
+            <p class="etiqueta">01 · Fundamentos</p>
             <h2>¿Qué es el hardware?</h2>
             <p>El <strong>hardware</strong> es el conjunto de componentes físicos de un ordenador.</p>
-            <h2>Principales componentes</h2>
+            <h3>Principales componentes</h3>
             <p>Los componentes principales de un ordenador son:</p>
-            <ul>
+            <ul class="lista-hardware">
                 <li>Procesador (CPU)</li>
                 <li>Memoria RAM</li>
                 <li>Placa base (Motherboard)</li>
                 <li>Disco duro (HDD) o unidad de estado sólido (SSD)</li>
                 <li>Tarjeta gráfica (GPU)</li>
             </ul>
-            <h2>Tabla comparativa de componentes</h2>
-            <table>
-                <caption>Funciones del hardware</caption>
-                <tr>
-                    <th>Componentes</th>
-                    <th>Función principal</th>
-                </tr>
-                <tr>
-                    <td>Procesador (CPU)</td>
-                    <td>Ejecuta instrucciones</td>
-                </tr>
-                <tr>
-                    <td>Memoria RAM</td>
-                    <td>Almacena datos y programas en uso</td>
-                </tr>
-                <tr>
-                    <td>Placa base (Motherboard)</td>
-                    <td>Conecta todos los componentes del ordenador</td>
-                </tr>
-                <tr>
-                    <td>Disco duro (HDD) o unidad de estado sólido (SSD)</td>
-                    <td>Almacena datos de forma permanente</td>
-                </tr>
-                <tr>
-                    <td>Tarjeta gráfica (GPU)</td>
-                    <td>Procesa y renderiza gráficos</td>
-                </tr>
-            </table>
+            <h3>Tabla comparativa de componentes</h3>
+            <div class="tabla-responsive" tabindex="0" role="region" aria-label="Funciones del hardware">
+                <table>
+                    <caption>Funciones del hardware</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Componentes</th>
+                            <th scope="col">Función principal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Procesador (CPU)</td>
+                            <td>Ejecuta instrucciones</td>
+                        </tr>
+                        <tr>
+                            <td>Memoria RAM</td>
+                            <td>Almacena datos y programas en uso</td>
+                        </tr>
+                        <tr>
+                            <td>Placa base (Motherboard)</td>
+                            <td>Conecta todos los componentes del ordenador</td>
+                        </tr>
+                        <tr>
+                            <td>Disco duro (HDD) o unidad de estado sólido (SSD)</td>
+                            <td>Almacena datos de forma permanente</td>
+                        </tr>
+                        <tr>
+                            <td>Tarjeta gráfica (GPU)</td>
+                            <td>Procesa y renderiza gráficos</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
 
-        <section id="guia-hardware">
+        <section id="guia-hardware" class="bloque">
             <h2>Conoce los componentes en profundidad</h2>
             <p>Cada componente cumple una función diferente dentro del ordenador. Conocer sus características nos ayuda a entender su rendimiento y decidir qué piezas necesitamos.</p>
             <div class="grid-componentes">
@@ -108,7 +126,7 @@
             </div>
         </section>
 
-        <section id="comparativa-almacenamiento">
+        <section id="comparativa-almacenamiento" class="bloque">
             <h2>HDD vs. SSD: ¿cuál es mejor?</h2>
             <p>Ambos dispositivos permiten guardar información de forma permanente, pero utilizan tecnologías diferentes. Estas diferencias influyen en la velocidad, el precio y su funcionamiento.</p>
             <table>
@@ -157,7 +175,7 @@
             </details>
         </section>
 
-        <section id="cpu-vs-gpu">
+        <section id="cpu-vs-gpu" class="bloque">
             <h2>CPU vs. GPU: ¿en qué se diferencian?</h2>
             <p>Aunque ambos componentes procesan información, están diseñados para destacar en diferentes tipos de operaciones.</p>
             <article>
@@ -180,12 +198,12 @@
             </aside>
         </section>
 
-        <section>
+        <section id="funcionamiento" class="bloque">
             <h2>Cómo trabajan juntos los componentes</h2>
             <p>Los componentes de un ordenador trabajan en conjunto para realizar tareas complejas. El procesador ejecuta las instrucciones, la memoria RAM almacena los datos en uso, la placa base conecta todos los componentes, y el disco duro almacena los datos de forma permanente.</p>
             <p>La placa base conecta todos los componentes y permite que comuniquen entre sí. A su vez, el SSD almacena los datos de forma más rápida y eficiente.</p>
             <figure>
-                <img src="img/componentes.png" alt="Componentes de un ordenador" width="700">
+                <img alt="Componentes de un ordenador" src="img/componentes.png" width="700">
                 <figcaption>Componentes internos de un ordenador y sus funciones.</figcaption>
             </figure>
             <h2>Explicación en audio</h2>
