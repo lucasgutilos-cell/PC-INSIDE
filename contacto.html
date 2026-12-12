@@ -25,35 +25,63 @@
     <main id="contenido">
         <div class="titulo-pagina">
             <p class="etiqueta">Contacto</p>
-            <h1>Contacto</h1>
-            <p>Si tienes alguna pregunta o sugerencia, no dudes en contactarnos.</p>
+            <h1>¿En qué podemos ayudarte?</h1>
+            <p>Si tienes alguna pregunta o sugerencia sobre hardware, utiliza nuestro formulario educativo.</p>
         </div>
 
-        <section>
-            <h2>Envíanos tu consulta.</h2>
-            <p>Completa el siguiente formulario para solicitar informacion.</p>
-            <p>Todos los campos son obligatorios.</p>
-            <form>
-                <label for="nombre">Nombre:</label>
-                <input type="text" id="nombre" name="nombre" required>
-                <label for="email">Correo electrónico:</label>
-                <input type="email" id="email" name="email" required>
-                <label for="mensaje">Mensaje:</label>
-                <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
-                <label for="tema">¿Sobre qué componente necesitas información?</label>
-                <select id="tema" name="tema" required>
-                    <option value="">Selecciona un componente</option>
-                    <option value="cpu">Procesador (CPU)</option>
-                    <option value="ram">Memoria RAM</option>
-                    <option value="motherboard">Placa base (Motherboard)</option>
-                    <option value="hdd">Disco duro (HDD)</option>
-                    <option value="ssd">Unidad de estado sólido (SSD)</option>
-                    <option value="gpu">Tarjeta gráfica (GPU)</option>
-                </select>
-                <p><input type="checkbox" id="aceptacion" name="aceptacion" required> <label for="aceptacion">Acepto las condiciones del formulario de prueba.</label></p>
-                <button type="submit">Enviar</button>
-            </form>
-        </section>
+        <div class="contacto-grid">
+            <section class="bloque" id="formulario">
+                <p class="etiqueta">Formulario de contacto</p>
+                <h2>Envíanos tu consulta</h2>
+                <p>Completa todos los campos para probar la validación del formulario.</p>
+                <p id="aviso-formulario" class="aviso-formulario"><strong>Formulario de prueba:</strong> no envía mensajes ni almacena consultas en una base de datos. Utiliza únicamente datos ficticios; al enviarlo, los valores aparecerán en la URL de prueba.</p>
+                <form action="contacto.html#formulario" method="get" aria-describedby="aviso-formulario">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Usuario de prueba" required>
+
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="ejemplo@example.com" required>
+
+                    <label for="tema">¿Sobre qué componente necesitas información?</label>
+                    <select id="tema" name="tema" required>
+                        <option value="">Selecciona un componente</option>
+                        <option value="cpu">Procesador (CPU)</option>
+                        <option value="ram">Memoria RAM</option>
+                        <option value="motherboard">Placa base (Motherboard)</option>
+                        <option value="hdd">Disco duro (HDD)</option>
+                        <option value="ssd">Unidad de estado sólido (SSD)</option>
+                        <option value="gpu">Tarjeta gráfica (GPU)</option>
+                        <option value="alimentacion">Fuente de alimentación y refrigeración</option>
+                        <option value="otro">Otra consulta</option>
+                    </select>
+
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu consulta de prueba..." required></textarea>
+
+                    <div class="aceptacion">
+                        <input type="checkbox" id="aceptacion" name="aceptacion" required>
+                        <label for="aceptacion">Acepto las condiciones del formulario de prueba.</label>
+                    </div>
+
+                    <div class="acciones">
+                        <button class="boton" type="submit">Enviar consulta de prueba</button>
+                        <button class="boton boton-secundario" type="reset">Limpiar campos</button>
+                    </div>
+                </form>
+            </section>
+
+            <aside class="contacto-ayuda">
+                <p class="etiqueta">Antes de preguntar</p>
+                <h2>Consulta nuestra guía</h2>
+                <p>Puede que encuentres la respuesta directamente en estas secciones.</p>
+                <ul>
+                    <li><a href="componentes.html#guia-hardware">Guía de componentes</a></li>
+                    <li><a href="componentes.html#comparativa-almacenamiento">HDD frente a SSD</a></li>
+                    <li><a href="componentes.html#cpu-vs-gpu">CPU frente a GPU</a></li>
+                </ul>
+                <a class="boton boton-secundario" href="componentes.html">Ver todos los componentes</a>
+            </aside>
+        </div>
     </main>
 
     <footer class="pie-pagina">

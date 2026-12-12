@@ -282,11 +282,30 @@ details p { margin: 14px 0 0; }
 .panel-audio audio { display: block; width: 100%; max-width: 480px; margin: 16px 0; }
 .panel-audio > p:last-child { margin-bottom: 0; }
 
-/* 10. FORMULARIO */
-form { max-width: 700px; margin: 30px auto; padding: 30px; background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); }
-form > label { display: block; margin-bottom: 8px; font-weight: bold; color: var(--acento); }
-form input[type="text"], form input[type="email"], form textarea, form select { display: block; width: 100%; padding: 12px; margin-bottom: 22px; background: var(--fondo); color: var(--texto); border: 1px solid var(--borde); border-radius: 8px; font: inherit; }
+/* 10. FORMULARIO DE CONTACTO */
+.contacto-grid { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); align-items: start; gap: 24px; }
+.contacto-ayuda { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); padding: 24px; }
+.contacto-ayuda ul { padding-left: 20px; margin-bottom: 24px; }
+.contacto-ayuda li { margin-bottom: 10px; }
+.aviso-formulario { padding: 14px; background: var(--fondo); border-left: 3px solid var(--acento); border-radius: 6px; font-size: 0.9rem; color: var(--texto-suave); }
+form { margin-top: 24px; }
+form > label { display: block; margin-bottom: 8px; color: var(--texto); font-weight: bold; }
+form input[type="text"], form input[type="email"], form textarea, form select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 20px;
+    padding: 12px 14px;
+    background: var(--fondo);
+    color: var(--texto);
+    border: 1px solid #607c99;
+    border-radius: 8px;
+    font: inherit;
+}
+form input::placeholder, form textarea::placeholder { color: #a4b7ca; }
+form textarea { resize: vertical; min-height: 130px; }
+form select { color-scheme: dark; }
 form input:focus, form textarea:focus, form select:focus { outline: 2px solid var(--acento); outline-offset: 2px; }
-form input[type="checkbox"] { accent-color: var(--acento); }
-form button { background: var(--acento); color: var(--fondo); padding: 12px 20px; border: 0; border-radius: 8px; font: inherit; font-weight: bold; cursor: pointer; }
-form button:hover { background: var(--acento-hover); }
+.aceptacion { display: flex; align-items: flex-start; gap: 10px; margin-top: 8px; }
+.aceptacion input { width: 18px; height: 18px; flex-shrink: 0; margin: 4px 0 0; accent-color: var(--acento); }
+.aceptacion label { cursor: pointer; }
