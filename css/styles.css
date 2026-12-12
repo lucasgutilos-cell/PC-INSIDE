@@ -273,6 +273,14 @@ details p { margin: 14px 0 0; }
 #cpu-vs-gpu aside h3 { color: var(--acento); margin-top: 0; }
 #cpu-vs-gpu aside p:last-child { margin-bottom: 0; }
 
+/* 09. IMAGENES Y AUDIO */
+.figura-hardware { margin: 24px auto; max-width: 760px; padding: 16px; background: var(--fondo); border: 1px solid var(--borde); border-radius: 12px; }
+.figura-hardware img { margin: 0 auto; border-radius: 8px; }
+.figura-hardware figcaption { text-align: center; }
+.panel-audio { background: var(--fondo); padding: 22px; border: 1px solid var(--borde); border-radius: 12px; }
+.panel-audio h3 { margin-top: 0; }
+.panel-audio audio { display: block; width: 100%; max-width: 480px; margin: 16px 0; }
+.panel-audio > p:last-child { margin-bottom: 0; }
 
 /* 10. FORMULARIO */
 form { max-width: 700px; margin: 30px auto; padding: 30px; background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); }
