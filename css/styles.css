@@ -1,289 +1,160 @@
+/* 01. VARIABLES Y ESTILOS GENERALES */
+:root {
+    --fondo: #0b1220;
+    --superficie: #14243d;
+    --superficie-clara: #1c3150;
+    --borde: #294766;
+    --texto: #e6edf6;
+    --texto-suave: #cbd5e1;
+    --acento: #67e8f9;
+    --acento-hover: #a5f3fc;
+    --radio: 16px;
+    --sombra: 0 12px 32px rgba(0, 0, 0, 0.22);
+}
 
-/* ESTILOS GENERALES */
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
 
 body {
     margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #0b1220;
-    color: #e6edf6;
-    line-height: 1.6;
+    background: var(--fondo);
+    color: var(--texto);
+    line-height: 1.65;
 }
-
-/* CABECERA */
-
-header {
-    background-color: #14243d;
-    text-align: center;
-    padding: 35px 20px;
-}
-
-header h1 {
-    color: #67e8f9;
-    margin: 0;
-}
-
-header p {
-    color: #cbd5e1;
-}
-
-/* MENU DE NAVEGACION */
-
-nav {
-    background-color: #1c3150;
-    text-align: center;
-    padding: 15px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 15px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #67e8f9;
-}
-
-/* CONTENIDO PRINCIPAL */
 
 main {
-    max-width: 1050px;
-    margin: 35px auto;
-    padding: 0 20px;
-}
-
-/* PIE DE PAGINA */
-
-footer {
-    background-color: #14243d;
-    color: #cbd5e1;
-    text-align: center;
-    padding: 20px;
-}
-
-/* TARJETAS DE LA PORTADA */
-
-.perfiles {
-    margin-top: 45px;
-}
-
-.perfiles h2 {
-    color: #67e8f9;
-}
-
-.tarjetas {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 20px;
-    margin-top: 25px;
-}
-
-.tarjetas article {
-    background-color: #14243d;
-    border: 1px solid #294766;
-    border-radius: 14px;
-    padding: 22px;
-}
-
-.tarjetas h3 {
-    color: #67e8f9;
-    margin-top: 0;
-}
-
-/* TABLAS DE COMPONENTES */
-
-table {
     width: 100%;
-    border-collapse: collapse;
-    margin: 25px 0;
-    background-color: #14243d;
-    border: 1px solid #294766;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 40px 24px 64px;
+    flex: 1;
 }
 
-caption {
-    color: #67e8f9;
+h1, h2, h3 { line-height: 1.25; }
+h1 { font-size: clamp(2rem, 4vw, 3rem); margin: 0 0 16px; }
+h2 { font-size: clamp(1.45rem, 2.5vw, 2rem); margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 24px 0 10px; }
+p { margin: 0 0 16px; }
+a { color: var(--acento); text-underline-offset: 3px; }
+a:hover { color: var(--acento-hover); }
+img { display: block; max-width: 100%; height: auto; }
+figure { margin: 24px 0; }
+figcaption { margin-top: 10px; color: var(--texto-suave); font-size: 0.9rem; }
+audio { max-width: 100%; }
+section + section { margin-top: 40px; }
+
+.etiqueta {
+    color: var(--acento);
+    font-size: 0.78rem;
     font-weight: bold;
-    padding: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin-bottom: 12px;
 }
 
-th, td {
-    padding: 14px;
-    border: 1px solid #294766;
-    text-align: left;
+.titulo-pagina { margin-bottom: 36px; }
+.titulo-pagina > p:last-child { color: var(--texto-suave); max-width: 700px; font-size: 1.08rem; }
+
+/* 02. CABECERA, NAVEGACION Y PIE */
+.cabecera {
+    background: var(--superficie);
+    border-bottom: 1px solid var(--borde);
 }
 
-th {
-    background-color: #1c3150;
-    color: #67e8f9;
-}
-
-tr:nth-child(even) {
-    background-color: #192c47;
-}
-
-/* TARJETAS DE LA GUIA DE HARDWARE */
-
-#guia-hardware {
-    margin-top: 45px;
-}
-
-#guia-hardware h2 {
-    color: #67e8f9;
-}
-
-.grid-componentes {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+.barra-superior, .pie-contenido {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     gap: 20px;
-    margin-top: 25px;
+    flex-wrap: wrap;
 }
 
-.grid-componentes article {
-    background-color: #14243d;
-    border: 1px solid #294766;
-    border-radius: 14px;
-    padding: 24px;
-}
-
-.grid-componentes h3 {
-    color: #67e8f9;
-    margin-top: 0;
-}
-
-.grid-componentes strong {
-    color: #a5f3fc;
-}
-
-/* EFECTOS EN LAS TARJETAS */
-
-.tarjetas article,
-.grid-componentes article {
-    transition: transform 0.25s ease,
-                border-color 0.25s ease,
-                box-shadow 0.25s ease;
-}
-
-.tarjetas article:hover,
-.grid-componentes article:hover {
-    transform: translateY(-5px);
-    border-color: #67e8f9;
-    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
-}
-
-/* DESPLEGABLE HDD Y SSD */
-
-#comparativa-almacenamiento details {
-    background-color: #14243d;
-    border: 1px solid #294766;
-    border-radius: 12px;
-    padding: 18px 22px;
-    margin-top: 20px;
-}
-
-#comparativa-almacenamiento summary {
-    color: #67e8f9;
+.marca {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--texto);
+    font-size: 1.25rem;
     font-weight: bold;
-    cursor: pointer;
+    letter-spacing: 0.04em;
+    text-decoration: none;
 }
 
-#comparativa-almacenamiento details[open] {
-    border-color: #67e8f9;
-}
-
-#comparativa-almacenamiento details p {
-    color: #e6edf6;
-    margin-bottom: 10px;
-}
-
-
-/* CONSEJO DE PC INSIDE */
-
-#cpu-vs-gpu aside {
-    background-color: #14243d;
-    border-left: 4px solid #67e8f9;
+.marca-icono {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
     border-radius: 10px;
-    padding: 20px 25px;
-    margin-top: 30px;
+    background: var(--acento);
+    color: var(--fondo);
+    font-size: 0.9rem;
 }
 
-#cpu-vs-gpu aside h3 {
-    color: #67e8f9;
-    margin-top: 0;
-}
+.marca-acento { color: var(--acento); }
 
-#cpu-vs-gpu aside p {
-    color: #e6edf6;
-}
-
-/* FORMULARIO DE CONTACTO */
-
-form {
-    max-width: 700px;
-    margin: 30px auto;
-    padding: 30px;
-    background-color: #14243d;
-    border: 1px solid #294766;
-    border-radius: 14px;
-}
-
-form > label {
-    display: block;
-    margin-bottom: 8px;
+.menu-principal { display: flex; flex-wrap: wrap; gap: 8px; }
+.menu-principal a {
+    color: var(--texto-suave);
+    text-decoration: none;
     font-weight: bold;
-    color: #67e8f9;
-}
-
-form input[type="text"],
-form input[type="email"],
-form textarea,
-form select {
-    display: block;
-    width: 100%;
-    box-sizing: border-box;
-    padding: 12px;
-    margin-bottom: 22px;
-    background-color: #0b1220;
-    color: white;
-    border: 1px solid #294766;
+    padding: 9px 14px;
     border-radius: 8px;
-    font-family: inherit;
-    font-size: 16px;
 }
-
-/* CAMPO SELECCIONADO */
-
-form input:focus,
-form textarea:focus,
-form select:focus {
-    outline: 2px solid #67e8f9;
-    outline-offset: 2px;
+.menu-principal a:hover, .menu-principal a[aria-current="page"] {
+    color: var(--acento);
+    background: var(--superficie-clara);
 }
+.menu-principal a[aria-current="page"] { box-shadow: inset 0 -2px var(--acento); }
 
-/* CASILLA DE ACEPTACION */
+.pie-pagina { background: var(--superficie); border-top: 1px solid var(--borde); }
+.pie-contenido { padding-top: 24px; padding-bottom: 24px; color: var(--texto-suave); }
+.pie-contenido p { margin: 0; font-size: 0.9rem; }
+.pie-contenido .pie-marca { font-weight: bold; color: var(--acento); font-size: 1rem; }
 
-form p {
-    margin: 20px 0;
-}
 
-form input[type="checkbox"] {
-    accent-color: #67e8f9;
-}
+/* 04. TARJETAS DE LA PORTADA */
+.tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 20px; margin-top: 24px; }
+.tarjetas article { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); padding: 22px; }
+.tarjetas h3 { color: var(--acento); margin-top: 0; }
 
-/* BOTON DE ENVIO */
 
-form button {
-    background-color: #67e8f9;
-    color: #0b1220;
-    padding: 13px 25px;
-    border: none;
-    border-radius: 8px;
-    font-weight: bold;
-    font-size: 16px;
-    cursor: pointer;
-    transition: background-color 0.25s ease;
-}
+/* 06. TABLAS */
+table { width: 100%; border-collapse: collapse; margin: 20px 0; background: var(--superficie); }
+caption { color: var(--acento); font-weight: bold; padding: 12px; text-align: left; }
+th, td { padding: 14px; border: 1px solid var(--borde); text-align: left; }
+th { background: var(--superficie-clara); color: var(--acento); }
+tr:nth-child(even) { background: #192c47; }
+.tabla-responsive { overflow-x: auto; }
 
-form button:hover {
-    background-color: #22d3ee;
-}
+/* 07. TARJETAS DE HARDWARE */
+.grid-componentes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 24px; }
+.grid-componentes article { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); padding: 24px; }
+.grid-componentes h3 { color: var(--acento); margin-top: 0; }
+.grid-componentes strong { color: var(--acento-hover); }
+
+/* 08. DESPLEGABLE Y CONSEJO */
+details { background: var(--superficie); border: 1px solid var(--borde); border-radius: 12px; padding: 18px; }
+summary { color: var(--acento); font-weight: bold; cursor: pointer; }
+details[open] { border-color: var(--acento); }
+details p { margin: 12px 0 0; }
+#cpu-vs-gpu aside { background: var(--superficie); border-left: 4px solid var(--acento); padding: 20px; border-radius: 10px; }
+#cpu-vs-gpu aside h3 { color: var(--acento); margin-top: 0; }
+
+
+/* 10. FORMULARIO */
+form { max-width: 700px; margin: 30px auto; padding: 30px; background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); }
+form > label { display: block; margin-bottom: 8px; font-weight: bold; color: var(--acento); }
+form input[type="text"], form input[type="email"], form textarea, form select { display: block; width: 100%; padding: 12px; margin-bottom: 22px; background: var(--fondo); color: var(--texto); border: 1px solid var(--borde); border-radius: 8px; font: inherit; }
+form input:focus, form textarea:focus, form select:focus { outline: 2px solid var(--acento); outline-offset: 2px; }
+form input[type="checkbox"] { accent-color: var(--acento); }
+form button { background: var(--acento); color: var(--fondo); padding: 12px 20px; border: 0; border-radius: 8px; font: inherit; font-weight: bold; cursor: pointer; }
+form button:hover { background: var(--acento-hover); }

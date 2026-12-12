@@ -3,26 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guía de hardware: CPU, RAM, GPU, placa base, almacenamiento y comparativas.">
     <title>PC INSIDE - Componentes</title>
-<link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
-<body >
-    <header>
-            <h1>Componentes de un ordenador</h1>
-            <p>Conoce las piezas que forman un PC.</p>
+<body>
+    <header class="cabecera">
+        <div class="barra-superior">
+            <a class="marca" href="index.html">
+                <span class="marca-icono" aria-hidden="true">PC</span>
+                <span>PC <span class="marca-acento">INSIDE</span></span>
+            </a>
+            <nav class="menu-principal" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="componentes.html" aria-current="page">Componentes</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
     </header>
-    <nav>
-            <a href="index.html">Inicio</a>
-            <a href="componentes.html">Componentes</a>
-            <a href="contacto.html">Contacto</a>
-    </nav>
 
-    <main>
+    <main id="contenido">
+        <div class="titulo-pagina">
+            <p class="etiqueta">Guía de hardware</p>
+            <h1>Componentes de un ordenador</h1>
+            <p>Conoce las piezas que forman un PC, sus funciones y cómo trabajan juntas.</p>
+        </div>
+
         <section>
             <h2>¿Qué es el hardware?</h2>
-            <p>
-                    El <strong>hardware</strong> es el conjunto de componentes físicos de un ordenador.
-            </p>
+            <p>El <strong>hardware</strong> es el conjunto de componentes físicos de un ordenador.</p>
             <h2>Principales componentes</h2>
             <p>Los componentes principales de un ordenador son:</p>
             <ul>
@@ -35,340 +44,167 @@
             <h2>Tabla comparativa de componentes</h2>
             <table>
                 <caption>Funciones del hardware</caption>
-
                 <tr>
-                        <th>Componentes</th>
-                        <th>Función principal</th>
+                    <th>Componentes</th>
+                    <th>Función principal</th>
                 </tr>
                 <tr>
-                        <td>Procesador (CPU)</td>
-                        <td>Ejecuta instrucciones</td>
+                    <td>Procesador (CPU)</td>
+                    <td>Ejecuta instrucciones</td>
                 </tr>
                 <tr>
-                        <td>Memoria RAM</td>
-                        <td>Almacena datos y programas en uso</td>
+                    <td>Memoria RAM</td>
+                    <td>Almacena datos y programas en uso</td>
                 </tr>
                 <tr>
-                        <td>Placa base (Motherboard)</td>
-                        <td>Conecta todos los componentes del ordenador</td>
+                    <td>Placa base (Motherboard)</td>
+                    <td>Conecta todos los componentes del ordenador</td>
                 </tr>
                 <tr>
-                        <td>Disco duro (HDD) o unidad de estado sólido (SSD)</td>
-                        <td>Almacena datos de forma permanente</td>
+                    <td>Disco duro (HDD) o unidad de estado sólido (SSD)</td>
+                    <td>Almacena datos de forma permanente</td>
                 </tr>
-
                 <tr>
-                        <td>Tarjeta gráfica (GPU)</td>
-                        <td>Procesa y renderiza gráficos</td>
+                    <td>Tarjeta gráfica (GPU)</td>
+                    <td>Procesa y renderiza gráficos</td>
                 </tr>
-
             </table>
         </section>
-        
+
         <section id="guia-hardware">
             <h2>Conoce los componentes en profundidad</h2>
-
-            <p>
-                Cada componente cumple una función diferente
-                dentro del ordenador. Conocer sus características
-                nos ayuda a entender su rendimiento y decidir
-                qué piezas necesitamos.
-            </p>
-
+            <p>Cada componente cumple una función diferente dentro del ordenador. Conocer sus características nos ayuda a entender su rendimiento y decidir qué piezas necesitamos.</p>
             <div class="grid-componentes">
-            <article>
-                <h3>Procesador (CPU)</h3>
-
-                <p>
-                    La CPU es la encargada de ejecutar las
-                    instrucciones de los programas y procesar
-                    datos. Su rendimiento depende de factores
-                    como la arquitectura, el número de núcleos
-                    y la frecuencia de funcionamiento.
-                </p>
-
-                <p>
-                    <strong>Ejemplo práctico:</strong>
-                    al comprimir archivos o ejecutar varios
-                    programas, el procesador realiza muchas
-                    de las operaciones necesarias.
-                </p>
-            </article>
-
-            <article>
-                <h3>Memoria RAM</h3>
-
-                <p>
-                    La RAM almacena temporalmente los datos
-                    que necesitan los programas en ejecución.
-                    Su contenido se pierde al apagar el equipo.
-                </p>
-
-                <p>
-                    <strong>Ejemplo práctico:</strong>
-                    si utilizamos varias máquinas virtuales,
-                    necesitaremos suficiente RAM para repartir
-                    memoria entre los sistemas operativos.
-                </p>
-            </article>
-
-            <article>
-                <h3>Placa base</h3>
-
-                <p>
-                    La placa base conecta los componentes
-                    y permite su comunicación. Contiene
-                    conexiones para el procesador, la memoria,
-                    el almacenamiento y otros dispositivos.
-                </p>
-
-                <p>
-                    <strong>Ejemplo práctico:</strong>
-                    antes de cambiar un procesador debemos
-                    comprobar que sea compatible con el
-                    zócalo y la plataforma de la placa base.
-                </p>
-            </article>
-            
-            <article>
-                <h3>Tarjeta gráfica (GPU)</h3>
-
-                <p>
-                    La GPU se encarga de procesar gráficos y
-                    generar las imágenes que aparecen en pantalla.
-                    Es especialmente importante en videojuegos,
-                    diseño 3D y aplicaciones que necesitan realizar
-                    muchos cálculos en paralelo.
-                </p>
-
-                <p>
-                    <strong>Ejemplo práctico:</strong>
-                    al ejecutar un videojuego, la GPU procesa
-                    los elementos gráficos para mostrar
-                    las imágenes de forma fluida.
-                </p>
-            </article>
-
-            <article>
-                <h3>Almacenamiento HDD y SSD</h3>
-
-                <p>
-                    Los discos HDD y las unidades SSD permiten
-                    almacenar archivos, programas y sistemas
-                    operativos de forma permanente.
-                    Los HDD utilizan discos magnéticos,
-                    mientras que los SSD emplean memoria flash
-                    y suelen ofrecer velocidades superiores.
-                </p>
-
-                <p>
-                    <strong>Ejemplo práctico:</strong>
-                    instalar Windows en un SSD permite
-                    normalmente iniciar el sistema y abrir
-                    programas más rápido que con un HDD.
-                </p>
-            </article>
-
-            <article>
-                <h3>Fuente de alimentación y refrigeración</h3>
-
-                <p>
-                    La fuente de alimentación proporciona
-                    energía eléctrica a los componentes
-                    del ordenador. Por otro lado, los sistemas
-                    de refrigeración ayudan a disipar el calor
-                    generado durante su funcionamiento.
-                </p>
-
-                <p>
-                    <strong>Ejemplo práctico:</strong>
-                    si utilizamos componentes de alto rendimiento,
-                    necesitamos una fuente adecuada y una buena
-                    refrigeración para mantener el equipo
-                    funcionando correctamente.
-                </p>
-            </article>
+                <article>
+                    <h3>Procesador (CPU)</h3>
+                    <p>La CPU es la encargada de ejecutar las instrucciones de los programas y procesar datos. Su rendimiento depende de factores como la arquitectura, el número de núcleos y la frecuencia de funcionamiento.</p>
+                    <p><strong>Ejemplo práctico:</strong> al comprimir archivos o ejecutar varios programas, el procesador realiza muchas de las operaciones necesarias.</p>
+                </article>
+                <article>
+                    <h3>Memoria RAM</h3>
+                    <p>La RAM almacena temporalmente los datos que necesitan los programas en ejecución. Su contenido se pierde al apagar el equipo.</p>
+                    <p><strong>Ejemplo práctico:</strong> si utilizamos varias máquinas virtuales, necesitaremos suficiente RAM para repartir memoria entre los sistemas operativos.</p>
+                </article>
+                <article>
+                    <h3>Placa base</h3>
+                    <p>La placa base conecta los componentes y permite su comunicación. Contiene conexiones para el procesador, la memoria, el almacenamiento y otros dispositivos.</p>
+                    <p><strong>Ejemplo práctico:</strong> antes de cambiar un procesador debemos comprobar que sea compatible con el zócalo y la plataforma de la placa base.</p>
+                </article>
+                <article>
+                    <h3>Tarjeta gráfica (GPU)</h3>
+                    <p>La GPU se encarga de procesar gráficos y generar las imágenes que aparecen en pantalla. Es especialmente importante en videojuegos, diseño 3D y aplicaciones que necesitan realizar muchos cálculos en paralelo.</p>
+                    <p><strong>Ejemplo práctico:</strong> al ejecutar un videojuego, la GPU procesa los elementos gráficos para mostrar las imágenes de forma fluida.</p>
+                </article>
+                <article>
+                    <h3>Almacenamiento HDD y SSD</h3>
+                    <p>Los discos HDD y las unidades SSD permiten almacenar archivos, programas y sistemas operativos de forma permanente. Los HDD utilizan discos magnéticos, mientras que los SSD emplean memoria flash y suelen ofrecer velocidades superiores.</p>
+                    <p><strong>Ejemplo práctico:</strong> instalar Windows en un SSD permite normalmente iniciar el sistema y abrir programas más rápido que con un HDD.</p>
+                </article>
+                <article>
+                    <h3>Fuente de alimentación y refrigeración</h3>
+                    <p>La fuente de alimentación proporciona energía eléctrica a los componentes del ordenador. Por otro lado, los sistemas de refrigeración ayudan a disipar el calor generado durante su funcionamiento.</p>
+                    <p><strong>Ejemplo práctico:</strong> si utilizamos componentes de alto rendimiento, necesitamos una fuente adecuada y una buena refrigeración para mantener el equipo funcionando correctamente.</p>
+                </article>
             </div>
-            
         </section>
 
         <section id="comparativa-almacenamiento">
             <h2>HDD vs. SSD: ¿cuál es mejor?</h2>
-
-            <p>
-                Ambos dispositivos permiten guardar información
-                de forma permanente, pero utilizan tecnologías
-                diferentes. Estas diferencias influyen en
-                la velocidad, el precio y su funcionamiento.
-            </p>
-
+            <p>Ambos dispositivos permiten guardar información de forma permanente, pero utilizan tecnologías diferentes. Estas diferencias influyen en la velocidad, el precio y su funcionamiento.</p>
             <table>
                 <caption>Comparativa entre HDD y SSD</caption>
-
                 <tr>
                     <th>Característica</th>
                     <th>HDD</th>
                     <th>SSD</th>
                 </tr>
-
                 <tr>
                     <th>Funcionamiento</th>
                     <td>Discos magnéticos mecánicos</td>
                     <td>Memoria flash</td>
                 </tr>
-
                 <tr>
                     <th>Velocidad de acceso</th>
                     <td>Generalmente menor</td>
                     <td>Generalmente mayor</td>
                 </tr>
-
                 <tr>
                     <th>Ruido</th>
                     <td>Puede producir ruido</td>
                     <td>Silencioso</td>
                 </tr>
-
                 <tr>
                     <th>Resistencia a golpes</th>
                     <td>Más sensible a los golpes</td>
                     <td>Generalmente más resistente</td>
                 </tr>
-
                 <tr>
                     <th>Precio por GB</th>
                     <td>Generalmente más económico</td>
                     <td>Generalmente más caro</td>
                 </tr>
-
                 <tr>
                     <th>Uso recomendado</th>
                     <td>Guardar grandes cantidades de datos</td>
                     <td>Sistema operativo y programas</td>
                 </tr>
             </table>
-            
             <h3>¿Qué almacenamiento debería elegir?</h3>
-
             <details>
-                <summary>
-                    ¿Qué elegiría para estudiar informática?
-                </summary>
-
-                <p>
-                    Un SSD es una buena opción para instalar
-                    Windows, Ubuntu y los programas que utilizamos
-                    en clase. Su rapidez ayuda a reducir los
-                    tiempos de carga.
-                </p>
-
-                <p>
-                    Si necesitamos almacenar muchos archivos
-                    o realizar copias de seguridad, podemos
-                    complementarlo con un HDD de gran capacidad.
-                </p>
+                <summary>¿Qué elegiría para estudiar informática?</summary>
+                <p>Un SSD es una buena opción para instalar Windows, Ubuntu y los programas que utilizamos en clase. Su rapidez ayuda a reducir los tiempos de carga.</p>
+                <p>Si necesitamos almacenar muchos archivos o realizar copias de seguridad, podemos complementarlo con un HDD de gran capacidad.</p>
             </details>
-
         </section>
-        
+
         <section id="cpu-vs-gpu">
             <h2>CPU vs. GPU: ¿en qué se diferencian?</h2>
-
-            <p>
-                Aunque ambos componentes procesan información,
-                están diseñados para destacar en diferentes
-                tipos de operaciones.
-            </p>
-
+            <p>Aunque ambos componentes procesan información, están diseñados para destacar en diferentes tipos de operaciones.</p>
             <article>
                 <h3>CPU: procesamiento general</h3>
-
-                <p>
-                    La CPU ejecuta instrucciones de los programas,
-                    gestiona diferentes tareas del sistema y
-                    destaca en operaciones que necesitan
-                    respuestas rápidas y complejas.
-                </p>
-
-                <p>
-                    Es fundamental para el funcionamiento
-                    del sistema operativo y las aplicaciones.
-                </p>
+                <p>La CPU ejecuta instrucciones de los programas, gestiona diferentes tareas del sistema y destaca en operaciones que necesitan respuestas rápidas y complejas.</p>
+                <p>Es fundamental para el funcionamiento del sistema operativo y las aplicaciones.</p>
             </article>
-
             <article>
                 <h3>GPU: procesamiento paralelo</h3>
-
-                <p>
-                    La GPU está especializada en realizar
-                    numerosas operaciones en paralelo.
-                    Se utiliza para procesar gráficos,
-                    generar imágenes y acelerar determinadas
-                    tareas de cálculo.
-                </p>
-
-                <p>
-                    Resulta especialmente útil en videojuegos,
-                    diseño 3D, edición multimedia y algunas
-                    aplicaciones de inteligencia artificial.
-                </p>
+                <p>La GPU está especializada en realizar numerosas operaciones en paralelo. Se utiliza para procesar gráficos, generar imágenes y acelerar determinadas tareas de cálculo.</p>
+                <p>Resulta especialmente útil en videojuegos, diseño 3D, edición multimedia y algunas aplicaciones de inteligencia artificial.</p>
             </article>
-
             <h3>Ejemplo: ejecutar un videojuego</h3>
-
-            <p>
-                Mientras la CPU procesa la lógica del juego,
-                las instrucciones y determinadas simulaciones,
-                la GPU se encarga principalmente de generar
-                los gráficos que aparecen en pantalla.
-            </p>
-
-            <p>
-                Ambos componentes trabajan conjuntamente.
-                Por eso, tener una tarjeta gráfica potente
-                no garantiza un buen rendimiento si el
-                procesador limita el funcionamiento del equipo.
-            </p>
-            
+            <p>Mientras la CPU procesa la lógica del juego, las instrucciones y determinadas simulaciones, la GPU se encarga principalmente de generar los gráficos que aparecen en pantalla.</p>
+            <p>Ambos componentes trabajan conjuntamente. Por eso, tener una tarjeta gráfica potente no garantiza un buen rendimiento si el procesador limita el funcionamiento del equipo.</p>
             <aside>
                 <h3>Consejo de PC INSIDE</h3>
-
-                <p>
-                    Si utilizas tu ordenador principalmente
-                    para navegar, estudiar o trabajar con
-                    documentos, no siempre necesitas una
-                    tarjeta gráfica dedicada.
-                </p>
-
-                <p>
-                    Si quieres jugar a títulos exigentes
-                    o trabajar con gráficos 3D, conviene
-                    prestar especial atención al rendimiento
-                    de la GPU y a su equilibrio con la CPU.
-                </p>
+                <p>Si utilizas tu ordenador principalmente para navegar, estudiar o trabajar con documentos, no siempre necesitas una tarjeta gráfica dedicada.</p>
+                <p>Si quieres jugar a títulos exigentes o trabajar con gráficos 3D, conviene prestar especial atención al rendimiento de la GPU y a su equilibrio con la CPU.</p>
             </aside>
         </section>
 
         <section>
-                <h2>Cómo trabajan juntos los componentes</h2>
-                <p>Los componentes de un ordenador trabajan en conjunto para realizar tareas complejas. El procesador ejecuta las instrucciones, la memoria RAM almacena los datos en uso, la placa base conecta todos los componentes, y el disco duro almacena los datos de forma permanente.</p>
-                <p>La placa base conecta todos los componentes y permite que comuniquen entre sí. A su vez, el SSD almacena los datos de forma más rápida y eficiente.</p>
-                <figure>
-                    <img src="img/componentes.png" alt="Componentes de un ordenador" width="700">
-                    <figcaption>Componentes internos de un ordenador y sus funciones.</figcaption>
-                </figure>
-                <h2>Explicación en audio</h2>
-
-                <p>Escucha una breve explicación sobre el funcionamiento de los componentes de un ordenador.</p>
-
-                <audio controls>
-                        <source src="media/explicacion-hardware.mp3" type="audio/mpeg">
-                        Tu navegador no admite la reproducción de audio.
-                </audio>
+            <h2>Cómo trabajan juntos los componentes</h2>
+            <p>Los componentes de un ordenador trabajan en conjunto para realizar tareas complejas. El procesador ejecuta las instrucciones, la memoria RAM almacena los datos en uso, la placa base conecta todos los componentes, y el disco duro almacena los datos de forma permanente.</p>
+            <p>La placa base conecta todos los componentes y permite que comuniquen entre sí. A su vez, el SSD almacena los datos de forma más rápida y eficiente.</p>
+            <figure>
+                <img src="img/componentes.png" alt="Componentes de un ordenador" width="700">
+                <figcaption>Componentes internos de un ordenador y sus funciones.</figcaption>
+            </figure>
+            <h2>Explicación en audio</h2>
+            <p>Escucha una breve explicación sobre el funcionamiento de los componentes de un ordenador.</p>
+            <audio controls>
+                <source src="media/explicacion-hardware.mp3" type="audio/mpeg">
+                Tu navegador no admite la reproducción de audio.
+            </audio>
         </section>
     </main>
-    <footer>
-            <p>PC INSIDE - Proyecto educativo HTML5</p>
+
+    <footer class="pie-pagina">
+        <div class="pie-contenido">
+            <div>
+                <p class="pie-marca">PC INSIDE</p>
+                <p>Proyecto educativo HTML5 y CSS3 · Lenguaje de Marcas</p>
+            </div>
+            <a href="#contenido">Volver al inicio de la página ↑</a>
+        </div>
     </footer>
 </body>
 </html>

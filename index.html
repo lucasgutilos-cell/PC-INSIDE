@@ -1,101 +1,76 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubre el hardware de tu ordenador y aprende a elegir sus componentes.">
     <title>PC INSIDE - Inicio</title>
-<link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-
-    <header>
-        <h1>PC INSIDE</h1>
-        <p>Descubre el hardware de tu ordenador</p>
+    <header class="cabecera">
+        <div class="barra-superior">
+            <a class="marca" href="index.html">
+                <span class="marca-icono" aria-hidden="true">PC</span>
+                <span>PC <span class="marca-acento">INSIDE</span></span>
+            </a>
+            <nav class="menu-principal" aria-label="Navegación principal">
+                <a href="index.html" aria-current="page">Inicio</a>
+                <a href="componentes.html">Componentes</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
     </header>
 
-    <nav>
-        <a href="index.html">Inicio</a>
-        <a href="componentes.html">Componentes</a>
-        <a href="contacto.html">Contacto</a>
-    </nav>
+    <main id="contenido">
+        <div class="titulo-pagina">
+            <p class="etiqueta">Hardware y tecnología</p>
+            <h1>PC INSIDE</h1>
+            <p>Descubre el hardware de tu ordenador</p>
+        </div>
 
-    <main>
         <section>
             <h2>Bienvenido a PC INSIDE</h2>
             <img src="img/hardware.png" alt="Interior de un ordenador con sus componentes" width="600">
-
-            <p>
-                Aprende cómo funciona un ordenador
-                y conoce sus principales componentes.
-            </p>
-
+            <p>Aprende cómo funciona un ordenador y conoce sus principales componentes.</p>
             <h2>¿Qué aprenderás?</h2>
-
             <ul>
                 <li>Los componentes de un PC.</li>
                 <li>Las funciones de cada componente.</li>
                 <li>Cómo elegir el hardware adecuado.</li>
             </ul>
-            <p>
-                Si quieres aprender más sobre los componentes de un ordenador, puedes visitar <a href="https://es.wikipedia.org/wiki/Hardware"> esta página sobre hardware
-                </a>
-            </p>
-
-            <p>
-                <a href="componentes.html">
-                    Descubre los componentes
-                </a>
-            </p>
+            <p>Si quieres aprender más sobre los componentes de un ordenador, puedes visitar <a href="https://es.wikipedia.org/wiki/Hardware">esta página sobre hardware</a></p>
+            <p><a href="componentes.html">Descubre los componentes</a></p>
         </section>
-        
+
         <section class="perfiles">
             <h2>Un ordenador para cada necesidad</h2>
-
-            <p>
-                No todos los ordenadores están preparados
-                para realizar las mismas tareas. Conocer
-                sus componentes nos ayuda a elegir el
-                equipo más adecuado para cada situación.
-            </p>
-
+            <p>No todos los ordenadores están preparados para realizar las mismas tareas. Conocer sus componentes nos ayuda a elegir el equipo más adecuado para cada situación.</p>
             <div class="tarjetas">
-            <article>
-                <h3>Estudiar y trabajar</h3>
-                <p>
-                    Para navegar, utilizar programas de
-                    oficina o asistir a clases online,
-                    conviene contar con un SSD y
-                    suficiente memoria RAM.
-                </p>
-            </article>
-
-            <article>
-                <h3>Videojuegos</h3>
-                <p>
-                    Los videojuegos exigentes necesitan
-                    un buen equilibrio entre procesador,
-                    tarjeta gráfica y memoria RAM.
-                </p>
-            </article>
-
-            <article>
-                <h3>Programación y virtualización</h3>
-                <p>
-                    Al trabajar con varias máquinas
-                    virtuales, es importante disponer
-                    de suficiente RAM, un procesador
-                    adecuado y almacenamiento rápido.
-                </p>
-            </article>
+                <article>
+                    <h3>Estudiar y trabajar</h3>
+                    <p>Para navegar, utilizar programas de oficina o asistir a clases online, conviene contar con un SSD y suficiente memoria RAM.</p>
+                </article>
+                <article>
+                    <h3>Videojuegos</h3>
+                    <p>Los videojuegos exigentes necesitan un buen equilibrio entre procesador, tarjeta gráfica y memoria RAM.</p>
+                </article>
+                <article>
+                    <h3>Programación y virtualización</h3>
+                    <p>Al trabajar con varias máquinas virtuales, es importante disponer de suficiente RAM, un procesador adecuado y almacenamiento rápido.</p>
+                </article>
             </div>
         </section>
-
     </main>
 
-    <footer>
-        <p>PC INSIDE - Proyecto educativo HTML5</p>
+    <footer class="pie-pagina">
+        <div class="pie-contenido">
+            <div>
+                <p class="pie-marca">PC INSIDE</p>
+                <p>Proyecto educativo HTML5 y CSS3 · Lenguaje de Marcas</p>
+            </div>
+            <a href="#contenido">Volver al inicio de la página ↑</a>
+        </div>
     </footer>
-
 </body>
 </html>
