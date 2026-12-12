@@ -23,24 +23,31 @@
     </header>
 
     <main id="contenido">
-        <div class="titulo-pagina">
-            <p class="etiqueta">Hardware y tecnología</p>
-            <h1>PC INSIDE</h1>
-            <p>Descubre el hardware de tu ordenador</p>
-        </div>
+        <section class="portada" aria-labelledby="titulo-portada">
+            <div class="portada-texto">
+                <p class="etiqueta">Hardware y tecnología</p>
+                <h1 id="titulo-portada">Descubre lo que hay <span>dentro de tu PC.</span></h1>
+                <p>Aprende cómo funciona un ordenador, qué papel cumple cada componente y cómo elegir el hardware adecuado para tus necesidades.</p>
+                <div class="acciones">
+                    <a class="boton" href="componentes.html">Explorar componentes →</a>
+                    <a class="boton boton-secundario" href="contacto.html">Resolver dudas</a>
+                </div>
+            </div>
+            <figure class="portada-imagen">
+                <img src="img/hardware.png" alt="Interior de un ordenador con sus componentes" width="600">
+                <figcaption>Una mirada al interior de un ordenador.</figcaption>
+            </figure>
+        </section>
 
-        <section>
-            <h2>Bienvenido a PC INSIDE</h2>
-            <img src="img/hardware.png" alt="Interior de un ordenador con sus componentes" width="600">
-            <p>Aprende cómo funciona un ordenador y conoce sus principales componentes.</p>
-            <h2>¿Qué aprenderás?</h2>
-            <ul>
+        <section class="bloque" aria-labelledby="aprendizaje">
+            <p class="etiqueta">Empieza por lo esencial</p>
+            <h2 id="aprendizaje">¿Qué aprenderás?</h2>
+            <ul class="lista-aprendizaje">
                 <li>Los componentes de un PC.</li>
                 <li>Las funciones de cada componente.</li>
                 <li>Cómo elegir el hardware adecuado.</li>
             </ul>
-            <p>Si quieres aprender más sobre los componentes de un ordenador, puedes visitar <a href="https://es.wikipedia.org/wiki/Hardware">esta página sobre hardware</a></p>
-            <p><a href="componentes.html">Descubre los componentes</a></p>
+            <p>Amplía tus conocimientos en el <a href="https://es.wikipedia.org/wiki/Hardware">artículo sobre hardware de Wikipedia</a>.</p>
         </section>
 
         <section class="perfiles">
